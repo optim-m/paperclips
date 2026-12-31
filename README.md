@@ -33,10 +33,14 @@ Use **+** to start fresh, copy an open run or revisit a phase you’ve unlocked.
 | Action | Control |
 | --- | --- |
 | Repeat an action | Hold **Make Paperclip**, a price button or a purchase button. |
-| Buy in bulk | Choose **×1**, **×10** or **Max**. Hover to preview the cost and remaining balance. |
-| Queue or cancel | Right-click **×1**, **×10** or a project, even when dimmed. You can also focus it and press **Q**. |
+| Buy in bulk | Choose either batch or **Max**. Hover to preview the cost and remaining balance. |
+| Queue or cancel | Right-click either batch or a project, even when dimmed. You can also focus it and press **Q**. |
 | Pin or unpin a project | **Alt-click** the project. |
 | Set a price manually | Click the price chart or use **lower** / **raise**. This switches off **Auto price**. |
+
+**Adaptive purchases** are on by default in Enhanced mode. Each equipment row scales independently. Batches start at ×1 and ×10, grow to ×10 and ×100 at 1,000 units, then increase tenfold at each new power of ten. Wire uses spools purchased and probes use launches. Marketing, investment upgrades, processors, memory and trust keep their small batches.
+
+Hold **Shift** for ×1 and ×10, or turn off **Settings → Adaptive purchases** for all runs in this browser. Queued batches and held purchases keep their initial quantity across thresholds. **Max** always follows the live balance.
 
 Each item can have one pending order. An expensive project won’t block a later one you can already afford. Switching to Original pauses queued actions until you return to Enhanced.
 
